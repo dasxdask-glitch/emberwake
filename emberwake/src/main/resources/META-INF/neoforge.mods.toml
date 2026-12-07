@@ -1,0 +1,23 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "emberwake"
+version = "1.0.0"
+displayName = "Emberwake"
+description = '''Adds the Ember Tyrant, a three-phase Nether-forged boss with telegraphed attacks.'''
+
+[[dependencies.emberwake]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.emberwake]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.22)"
+ordering = "NONE"
+side = "BOTH"
